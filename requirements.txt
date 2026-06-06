@@ -1,0 +1,6 @@
+Node.js 
+express
+bcrypt
+bcryptjs
+dotenv
+jsonwebtoken
